@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#fff1f5">
+  <title>A little world for Jiffy ♡</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="petals" aria-hidden="true">♡　✿　♡　✧　♡　✿　♡</div>
+  <main class="shell">
+    <header class="topline">
+      <span class="tiny-heart">♡</span>
+      <span>MADE WITH LOVE, JUST FOR YOU</span>
+      <span class="tiny-heart">♡</span>
+    </header>
+
+    <section class="hero">
+      <div class="eyebrow">A little corner of the internet</div>
+      <h1>Hey, <em>Jiffy</em> ♡</h1>
+      <p class="intro">A tiny collection of words, memories and reminders — all for you.</p>
+      <a class="primary-button" href="#messages">Open your little notes <span>↓</span></a>
+      <div class="hero-flower" aria-hidden="true">✿</div>
+    </section>
+
+    <section class="note-intro" id="messages">
+      <div class="section-kicker">JUST BETWEEN US</div>
+      <h2>A few words for you</h2>
+      <p>Whenever you need a smile, come back and open a note.</p>
+    </section>
+
+    <section id="message-list" class="message-grid" aria-live="polite"></section>
+
+
+
+    <section class="memories" id="memories">
+      <div class="section-kicker">OUR LITTLE MEMORY GAME</div>
+      <h2>Do you remember this, Jiffy?</h2>
+      <p>Tap each picture to uncover a little note. No points, no pressure — just us. ♡</p>
+      <div class="memory-grid" id="memory-grid" aria-live="polite"></div>
+      <p class="memory-hint">Psst… open all four for one last surprise.</p>
+      <div id="memory-finale" class="memory-finale" hidden>
+        Four little snapshots, a thousand reasons to smile. More memories still waiting for us. 🌷
+      </div>
+    </section>
+
+
+    <section class="pick-me-up" id="pick-me-up">
+      <div class="section-kicker">A LITTLE CHECK-IN, MADAM</div>
+      <h2>How's my girl today?</h2>
+      <p>No need to pretend. Pick whatever feels closest. No judgement, only love. ♡</p>
+      <div class="mood-buttons">
+        <button class="mood-button" data-mood="tired" type="button"><span>😴</span> Tired</button>
+        <button class="mood-button" data-mood="low" type="button"><span>🥺</span> Not okay</button>
+        <button class="mood-button" data-mood="laugh" type="button"><span>😂</span> Make me laugh</button>
+        <button class="mood-button" data-mood="hug" type="button"><span>🫂</span> Need a hug</button>
+        <button class="mood-button" data-mood="peace" type="button"><span>🌿</span> Need peace</button>
+      </div>
+      <div id="mood-note" class="mood-note" aria-live="polite" hidden></div>
+      <p class="soft-reminder">And remember: you don't owe anyone a happy face or an instant reply. Take your time, ma. ❤️</p>
+    </section>
+
+    <section class="food-order" id="food-order">
+      <div class="food-emoji">🍱</div>
+      <div class="section-kicker">MMM SONA DELIVERY SERVICE</div>
+      <h2>What's the order, madam?</h2>
+      <p>Special priority delivery. Zero delivery charges. Lifetime free service. 😂❤️</p>
+      <div class="food-options">
+        <button class="food-option" data-food="Something spicy 🌶️" type="button">🌶️ Something spicy</button>
+        <button class="food-option" data-food="Comfort food 🍲" type="button">🍲 Comfort food</button>
+        <button class="food-option" data-food="Something sweet 🍰" type="button">🍰 Something sweet</button>
+        <button class="food-option" data-food="Surprise me, Sona! 🎁" type="button">🎁 Surprise me</button>
+      </div>
+      <div id="food-choice" class="food-choice" hidden aria-live="polite"></div>
+      <a id="food-send" class="primary-button food-send" href="#" target="_blank" rel="noopener" hidden>Send my order to Sona 💌</a>
+      <small class="food-fineprint">No actual order is placed — this just sends your choice to your sister.</small>
+    </section>
+
+    <section class="sunshine-game" id="sunshine-game">
+      <div class="section-kicker">A TINY WEATHER REPORT</div>
+      <h2>Tap for a little sunshine 🌦️</h2>
+      <p>Some days are cloudy. That's okay. Tap the cloud and let a little rainbow show up.</p>
+      <button id="weather-button" class="weather-button" type="button" aria-label="Reveal sunshine">☁️</button>
+      <div id="weather-result" class="weather-result" hidden>🌈 The rain won't stay forever, Jiffy. One gentle moment at a time. 🌷</div>
+    </section>
+
+    <section class="surprise">
+      <div class="surprise-flower">✿</div>
+      <div class="section-kicker">ONE LITTLE REMINDER</div>
+      <h2>You are loved. Always.</h2>
+      <p>Not just on the good days. On every ordinary, messy, wonderful day too.</p>
+      <button id="surprise-button" class="outline-button" type="button">A tiny surprise ✨</button>
+      <p id="surprise-text" class="surprise-text" hidden></p>
+    </section>
+
+    <footer>
+      <div class="footer-heart">♡</div>
+      <p>Made for Jiffy, with all my love.</p>
+      <small>Come back whenever you need a little warmth.</small>
+    </footer>
+  </main>
+  <script src="messages.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
